@@ -1,0 +1,86 @@
+/* MANAGE-1 strings (namespace m1). */
+window.addStrings('m1', {
+  home: {
+    title: 'Início',
+    today: 'Hoje',
+    searchPlaceholder: 'Peça, cliente ou venda',
+    cash: 'Caixa {v}',
+    openCash: 'Abrir caixa',
+    exchange: 'Troca',
+    entry: 'Entrada',
+    labels: 'Etiquetas',
+    sell: 'Vender',
+    sales: { one: '{n} venda', other: '{n} vendas' },
+    cashRow: 'Caixa',
+    low: '{n} acabando',
+    restock: 'Repor agora',
+    vsWeek: '{pct} vs semana passada',
+    days: ['D', 'S', 'T', 'Q', 'Q', 'S', 'S']
+  },
+  notif: {
+    title: 'Notificações',
+    markAll: 'Marcar todas',
+    empty: 'Nada novo por aqui'
+  },
+  search: {
+    title: 'Busca',
+    products: 'Peças',
+    customers: 'Clientes',
+    sales: 'Vendas',
+    all: 'Ver todas',
+    none: 'Nada encontrado',
+    pieces: { one: '{n} peça', other: '{n} peças' }
+  },
+  sales: {
+    title: 'Vendas',
+    today: 'Hoje',
+    week: 'Semana',
+    empty: 'Nenhuma venda hoje',
+    cancelled: 'Cancelada',
+    exchange: 'Troca',
+    exchanged: 'Trocada',
+    yesterday: 'Ontem',
+    count: { one: '{n} venda', other: '{n} vendas' },
+    detail: 'Venda',
+    items: 'Peças',
+    payments: 'Pagamento',
+    customer: 'Cliente',
+    noCustomer: 'Sem cliente',
+    credit: 'Crédito de troca',
+    change: 'Troco',
+    seller: 'Vendedora',
+    exchangeBtn: 'Troca',
+    receiptBtn: 'Reenviar recibo',
+    cancelBtn: 'Cancelar venda',
+    reasonLabel: 'Motivo',
+    notFound: 'Venda não encontrada',
+    qtyLine: '{color} · {size} · {qty}x',
+    exchangedNote: ' · trocada',
+    channels: { balcao: 'Balcão', whatsapp: 'WhatsApp', instagram: 'Instagram', outro: 'Outro' },
+    methods: { pix: 'Pix', dinheiro: 'Dinheiro', debito: 'Débito', credito: 'Crédito' }
+  },
+  cancel: {
+    title: 'Cancelar',
+    heading: 'Por quê?',
+    reasons: { erro: 'Erro de registro', desistiu: 'Cliente desistiu', outro: 'Outro' },
+    otherPlaceholder: 'Descreva o motivo',
+    submit: 'Cancelar venda',
+    confirmTitle: 'Cancelar {num}?',
+    confirmBody: 'Não tem como desfazer.',
+    confirmYes: 'Cancelar venda',
+    confirmNo: 'Voltar',
+    needsOwner: 'Precisa da Débora',
+    waiting: 'Aguardando…',
+    approved: 'Aprovada pela Débora',
+    done: 'Venda {num} cancelada'
+  },
+  exch: {
+    title: 'Troca',
+    pickTitle: 'Qual venda?',
+    pickPlaceholder: 'Número ou cliente',
+    credit: 'Crédito',
+    use: 'Usar crédito',
+    none: 'Nenhuma venda',
+    soldOut: 'Sem peças para trocar'
+  }
+});
